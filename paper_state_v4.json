@@ -5,18 +5,18 @@
   "strategies": {
     "TREND": {
       "BTCUSDT": {
-        "cash": 0.0,
-        "qty": 1.3818681275433834e-05,
-        "entry_price": 43705.42,
-        "entry_cost": 0.604736405638657,
-        "last_candle": 1796557800
+        "cash": 0.6424967956884478,
+        "qty": 0.0,
+        "entry_price": 0.0,
+        "entry_cost": 0.0,
+        "last_candle": 1796580000
       },
       "ETHUSDT": {
         "cash": 0.6093514996401371,
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796557800
+        "last_candle": 1796580000
       }
     },
     "REVERSAL": {
@@ -25,14 +25,14 @@
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796557800
+        "last_candle": 1796580000
       },
       "ETHUSDT": {
         "cash": 1.1379368835775088,
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796557800
+        "last_candle": 1796580000
       }
     }
   },
@@ -6865,6 +6865,16 @@
       "price": 1410.04,
       "qty": 0.00043271445330216984,
       "pnl": 0.026949245852434744,
+      "reason": "TAKE_PROFIT_NET"
+    },
+    {
+      "time_utc": "2026-12-06T18:09:30.437830+00:00",
+      "strategy": "TREND",
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "price": 46555.32,
+      "qty": 1.3818681275433834e-05,
+      "pnl": 0.037760390049790704,
       "reason": "TAKE_PROFIT_NET"
     }
   ]
