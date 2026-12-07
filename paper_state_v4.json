@@ -9,14 +9,14 @@
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796586600
+        "last_candle": 1796601600
       },
       "ETHUSDT": {
-        "cash": 0.0,
-        "qty": 0.00041989951780696354,
-        "entry_price": 1449.3,
-        "entry_cost": 0.6093514996401371,
-        "last_candle": 1796586600
+        "cash": 0.6000866838358199,
+        "qty": 0.0,
+        "entry_price": 0.0,
+        "entry_cost": 0.0,
+        "last_candle": 1796601600
       }
     },
     "REVERSAL": {
@@ -25,14 +25,14 @@
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796586600
+        "last_candle": 1796601600
       },
       "ETHUSDT": {
         "cash": 1.1379368835775088,
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796586600
+        "last_candle": 1796601600
       }
     }
   },
@@ -6886,6 +6886,16 @@
       "qty": 0.00041989951780696354,
       "pnl": 0.0,
       "reason": "روند صعودی تأییدشده و RSI مناسب"
+    },
+    {
+      "time_utc": "2026-12-07T00:08:14.498135+00:00",
+      "strategy": "TREND",
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "price": 1430.98,
+      "qty": 0.00041989951780696354,
+      "pnl": -0.009264815804317261,
+      "reason": "ضعف تأییدشده روند"
     }
   ]
 }
