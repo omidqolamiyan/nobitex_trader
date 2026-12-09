@@ -9,14 +9,14 @@
         "qty": 1.3534176878472689e-05,
         "entry_price": 47410.54,
         "entry_cost": 0.6424967956884478,
-        "last_candle": 1796789100
+        "last_candle": 1796798100
       },
       "ETHUSDT": {
         "cash": 0.5899868324344183,
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796789100
+        "last_candle": 1796798100
       }
     },
     "REVERSAL": {
@@ -25,14 +25,14 @@
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796789100
+        "last_candle": 1796798100
       },
       "ETHUSDT": {
         "cash": 1.1379368835775088,
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796789100
+        "last_candle": 1796798100
       }
     }
   },
