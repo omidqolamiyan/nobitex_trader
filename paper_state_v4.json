@@ -9,14 +9,14 @@
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796886000
+        "last_candle": 1796896500
       },
       "ETHUSDT": {
-        "cash": 0.0,
-        "qty": 0.00039112943279973056,
-        "entry_price": 1506.46,
-        "entry_cost": 0.5899868324344183,
-        "last_candle": 1796886000
+        "cash": 0.5714628462791825,
+        "qty": 0.0,
+        "entry_price": 0.0,
+        "entry_cost": 0.0,
+        "last_candle": 1796896500
       }
     },
     "REVERSAL": {
@@ -25,14 +25,14 @@
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796886000
+        "last_candle": 1796896500
       },
       "ETHUSDT": {
         "cash": 1.1379368835775088,
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1796886000
+        "last_candle": 1796896500
       }
     }
   },
@@ -6985,6 +6985,16 @@
       "price": 48849.0,
       "qty": 1.3672525685746673e-05,
       "pnl": -0.018251531500550366,
+      "reason": "STOP_LOSS_NET"
+    },
+    {
+      "time_utc": "2026-12-10T10:00:16.342951+00:00",
+      "strategy": "TREND",
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "price": 1462.96,
+      "qty": 0.00039112943279973056,
+      "pnl": -0.01852398615523576,
       "reason": "STOP_LOSS_NET"
     }
   ]
