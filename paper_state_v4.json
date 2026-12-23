@@ -5,18 +5,18 @@
   "strategies": {
     "TREND": {
       "BTCUSDT": {
-        "cash": 0.6131099362192077,
-        "qty": 0.0,
-        "entry_price": 0.0,
-        "entry_cost": 0.0,
-        "last_candle": 1798038000
+        "cash": 0.0,
+        "qty": 1.3077195732797754e-05,
+        "entry_price": 46823.03,
+        "entry_cost": 0.6131099362192077,
+        "last_candle": 1798046700
       },
       "ETHUSDT": {
-        "cash": 0.5967331026859657,
-        "qty": 0.0,
-        "entry_price": 0.0,
-        "entry_cost": 0.0,
-        "last_candle": 1798038000
+        "cash": 0.0,
+        "qty": 0.0003948731525947476,
+        "entry_price": 1509.24,
+        "entry_cost": 0.5967331026859657,
+        "last_candle": 1798046700
       }
     },
     "REVERSAL": {
@@ -25,14 +25,14 @@
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1798038000
+        "last_candle": 1798046700
       },
       "ETHUSDT": {
         "cash": 1.202794350411064,
         "qty": 0.0,
         "entry_price": 0.0,
         "entry_cost": 0.0,
-        "last_candle": 1798038000
+        "last_candle": 1798046700
       }
     }
   },
@@ -7476,6 +7476,26 @@
       "qty": 0.000391424739935231,
       "pnl": -0.01382888575481156,
       "reason": "STOP_LOSS_NET"
+    },
+    {
+      "time_utc": "2026-12-23T17:34:02.816143+00:00",
+      "strategy": "TREND",
+      "symbol": "BTCUSDT",
+      "side": "BUY",
+      "price": 46823.03,
+      "qty": 1.3077195732797754e-05,
+      "pnl": 0.0,
+      "reason": "روند صعودی تأییدشده و RSI مناسب"
+    },
+    {
+      "time_utc": "2026-12-23T17:34:02.816317+00:00",
+      "strategy": "TREND",
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "price": 1509.24,
+      "qty": 0.0003948731525947476,
+      "pnl": 0.0,
+      "reason": "روند صعودی تأییدشده و RSI مناسب"
     }
   ]
 }
